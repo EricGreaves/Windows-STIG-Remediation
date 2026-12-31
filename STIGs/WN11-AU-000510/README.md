@@ -8,6 +8,6 @@ Run Remediate-WN11-AU-000510.ps1 in elevated PowerShell. It sets the System even
 
 ## Validation
 
-The supplied Tenable screenshot shows Failed. PowerShell verified MaxSize = 32768 after the change. A passing Tenable rescan screenshot is still needed to document the result.
+Tenable Windows Compliance Checks reported Failed before remediation and Passed after the rescan. PowerShell verified MaxSize = 32768 KB. The fail, PowerShell, and pass screenshots are saved in the evidence archive.
 
 For managed systems, configure the corresponding Group Policy or MDM policy to maintain the setting.
